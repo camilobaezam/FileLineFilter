@@ -65,23 +65,37 @@ Archivo abierto.
 ## Ejemplo de archivo de entrada (cuentos.txt)
 
 Manzana roja y jugosa
+
 Perro corre en el parque
+
 Mañana voy al cine
+
 Sol brillante en el cielo
+
 Luna llena esta noche
+
 Montaña alta y nevada
+
 Mar azul y profundo
+
 Músico toca guitarra
+
 Pájaro canta al amanecer
+
 Mundo lleno de colores
 
 Después de filtrar con letra "M" → el archivo de salida contendrá:
 
 Manzana roja y jugosa
+
 Mañana voy al cine
+
 Montaña alta y nevada
+
 Mar azul y profundo
+
 Músico toca guitarra
+
 Mundo lleno de colores
 
 ## Notas importantes
