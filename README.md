@@ -46,9 +46,11 @@ Opciones:
 Elige una opción: 1
 
 Ruta del archivo de entrada: cuentos.txt
+
 Letra inicial a filtrar (ej: A, b, etc.): m
 
 Archivo de salida sugerido: cuentos_filtrado_M.txt
+
 ¿Quieres cambiar el nombre de salida? (s/n): n
 
 Procesando...
@@ -60,43 +62,44 @@ Operación completada:
 - Líneas filtradas: 12
 
 ¿Quieres abrir el archivo de salida ahora? (s/n): s
+
 Archivo abierto.
 
 ## Ejemplo de archivo de entrada (cuentos.txt)
 
-Manzana roja y jugosa
+Manzana roja y jugosa 
 
-Perro corre en el parque
+Perro corre en el parque 
 
-Mañana voy al cine
+Mañana voy al cine 
 
-Sol brillante en el cielo
+Sol brillante en el cielo 
 
-Luna llena esta noche
+Luna llena esta noche 
 
-Montaña alta y nevada
+Montaña alta y nevada 
 
-Mar azul y profundo
+Mar azul y profundo 
 
-Músico toca guitarra
+Músico toca guitarra 
 
-Pájaro canta al amanecer
+Pájaro canta al amanecer 
 
-Mundo lleno de colores
+Mundo lleno de colores 
 
 Después de filtrar con letra "M" → el archivo de salida contendrá:
 
-Manzana roja y jugosa
+Manzana roja y jugosa 
 
-Mañana voy al cine
+Mañana voy al cine 
 
-Montaña alta y nevada
+Montaña alta y nevada 
 
-Mar azul y profundo
+Mar azul y profundo 
 
-Músico toca guitarra
+Músico toca guitarra 
 
-Mundo lleno de colores
+Mundo lleno de colores 
 
 ## Notas importantes
 
